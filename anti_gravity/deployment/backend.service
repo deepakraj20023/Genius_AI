@@ -1,0 +1,12 @@
+[Unit]
+Description=Anti Gravity Backend Service
+After=network.target
+
+[Service]
+User=dell
+WorkingDirectory=/c/Users/dell/projectgeneius
+ExecStart=/c/Users/dell/projectgeneius/venv/bin/uvicorn anti_gravity.src.api.main:app --host 0.0.0.0 --port 8000
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

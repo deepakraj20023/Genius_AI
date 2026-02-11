@@ -1,0 +1,12 @@
+[Unit]
+Description=Anti Gravity Frontend Service
+After=network.target
+
+[Service]
+User=dell
+WorkingDirectory=/c/Users/dell/projectgeneius
+ExecStart=/c/Users/dell/projectgeneius/venv/bin/streamlit run anti_gravity/src/streamlit_app/app.py --server.port 8501
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

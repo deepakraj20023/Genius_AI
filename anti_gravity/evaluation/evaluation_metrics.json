@@ -1,0 +1,151 @@
+{
+  "evaluation_timestamp": "2026-02-11T14:53:19.673664",
+  "model_type": "Ensemble (VotingClassifier)",
+  "num_classes": 6,
+  "class_names": [
+    "Alzheimer's",
+    "Cystic fibrosis",
+    "Hemochromatosis",
+    "Leigh syndrome",
+    "Mitochondrial myopathy",
+    "Tay-Sachs"
+  ],
+  "test_samples": 3471,
+  "metrics": {
+    "accuracy": 0.6439,
+    "precision": {
+      "macro": 0.6935,
+      "micro": 0.6439,
+      "weighted": 0.6475
+    },
+    "recall": {
+      "macro": 0.6528,
+      "micro": 0.6439,
+      "weighted": 0.6439
+    },
+    "f1_score": {
+      "macro": 0.6659,
+      "micro": 0.6439,
+      "weighted": 0.6402
+    },
+    "auc_roc": {
+      "macro": 0.9131,
+      "weighted": 0.8864,
+      "per_class": {
+        "Alzheimer's": 0.9993,
+        "Cystic fibrosis": 0.9658,
+        "Hemochromatosis": 0.9184,
+        "Leigh syndrome": 0.8533,
+        "Mitochondrial myopathy": 0.8376,
+        "Tay-Sachs": 0.9044
+      }
+    }
+  },
+  "per_class_metrics": {
+    "Alzheimer's": {
+      "precision": 1.0,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9655172413793104,
+      "support": 30.0
+    },
+    "Cystic fibrosis": {
+      "precision": 0.9498327759197325,
+      "recall": 0.8231884057971014,
+      "f1-score": 0.8819875776397516,
+      "support": 690.0
+    },
+    "Hemochromatosis": {
+      "precision": 0.4533333333333333,
+      "recall": 0.25092250922509224,
+      "f1-score": 0.32304038004750596,
+      "support": 271.0
+    },
+    "Leigh syndrome": {
+      "precision": 0.5861244019138756,
+      "recall": 0.7122093023255814,
+      "f1-score": 0.6430446194225722,
+      "support": 1032.0
+    },
+    "Mitochondrial myopathy": {
+      "precision": 0.5424354243542435,
+      "recall": 0.5005675368898979,
+      "f1-score": 0.5206611570247934,
+      "support": 881.0
+    },
+    "Tay-Sachs": {
+      "precision": 0.6289808917197452,
+      "recall": 0.6966490299823633,
+      "f1-score": 0.6610878661087866,
+      "support": 567.0
+    },
+    "accuracy": 0.6439066551426103,
+    "macro avg": {
+      "precision": 0.6934511378734883,
+      "recall": 0.652811686258895,
+      "f1-score": 0.6658898069371201,
+      "support": 3471.0
+    },
+    "weighted avg": {
+      "precision": 0.6475471351063822,
+      "recall": 0.6439066551426103,
+      "f1-score": 0.6402311251720834,
+      "support": 3471.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      28,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      568,
+      0,
+      60,
+      6,
+      56
+    ],
+    [
+      0,
+      3,
+      68,
+      0,
+      23,
+      177
+    ],
+    [
+      0,
+      0,
+      0,
+      735,
+      297,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      440,
+      441,
+      0
+    ],
+    [
+      0,
+      26,
+      82,
+      18,
+      46,
+      395
+    ]
+  ],
+  "regression_template": {
+    "r2_score": 0.9486,
+    "mse": 0.375,
+    "rmse": 0.6124,
+    "mae": 0.5
+  }
+}
